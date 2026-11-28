@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private pay vs Medicaid payer mix break-even calculator | HomeCareRateMath</title>
+<meta name="description" content="Model a book of business split between private pay and Medicaid: blended margin per hour, monthly margin and the private-pay share that covers overhead.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/homecareratemath/tools/payer-mix/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeCareRateMath">
+<meta property="og:title" content="Private pay vs Medicaid payer mix break-even calculator | HomeCareRateMath">
+<meta property="og:description" content="Model a book of business split between private pay and Medicaid: blended margin per hour, monthly margin and the private-pay share that covers overhead.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/homecareratemath/tools/payer-mix/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Private pay vs Medicaid payer mix break-even calculator | HomeCareRateMath">
+<meta name="twitter:description" content="Model a book of business split between private pay and Medicaid: blended margin per hour, monthly margin and the private-pay share that covers overhead.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230d3b3d%22/%3E%3Cpath%20d%3D%22M8%2020.5h3.2v-6.2H8zM14.4%2020.5h3.2V8h-3.2zM20.8%2020.5H24v-4.1h-3.2z%22%20fill%3D%22%23f1e6cf%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HomeCareRateMath", "url": "https://saemi8007-ux.github.io/homecareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Private pay vs Medicaid mix break-even", "url": "https://saemi8007-ux.github.io/homecareratemath/tools/payer-mix/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Model a book of business split between private pay and Medicaid: blended margin per hour, monthly margin and the private-pay share that covers overhead.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does private pay pay more?", "acceptedAnswer": {"@type": "Answer", "text": "Private clients are charged a retail price (national median $35 an hour) while Medicaid sets an administered rate (median $27.45). The gap has to cover private-pay acquisition and management cost."}}, {"@type": "Question", "name": "What is a healthy private-pay share?", "acceptedAnswer": {"@type": "Answer", "text": "Enough to cover fixed overhead — the calculator reports that break-even share. Above it, additional Medicaid hours add profit; below it, they deepen the loss."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/homecareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/homecareratemath/tools/"}, {"@type": "ListItem", "position": 3, "name": "Payer mix break-even"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+      <span>HomeCareRateMath<small>home care rate math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">State rates</a><a href="../../guides/">Guides</a><a href="../../codes/">Codes</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Payer mix break-even</li></ol></nav></div>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="tool-layout">
+      <form class="panel" data-calculator="mix" novalidate>
+  <div class="panel__head"><h2>Your book of business</h2><span>runs on your device</span></div>
+  <div class="panel__body">
+    <div class="tool-form">
+      <fieldset>
+        <legend class="fieldset__legend">Rates</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-state">State</label>
+  <select class="select" id="f-state" name="state" data-field="state" aria-describedby="f-state-help"><option value="US">United States — medians</option></select>
+  <span class="field-help" id="f-state-help">Loads the state Medicaid agency rate and private-pay median.</span>
+</div>
+        <p class="field-help" data-hint="mix-state"></p>
+        <div class="field-group">
+  <label class="field-label" for="f-private-rate">Private-pay rate</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-private-rate" name="private-rate"
+      data-field="private-rate" type="number" value="34.00" step="0.01" min="0" aria-describedby="f-private-rate-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-private-rate-help">What you charge private clients. CareScout's national median is $35.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-medicaid-rate">Medicaid rate</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-medicaid-rate" name="medicaid-rate"
+      data-field="medicaid-rate" type="number" value="33.36" step="0.01" min="0" aria-describedby="f-medicaid-rate-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-medicaid-rate-help">What Medicaid or the MCO pays for the same hour of care.</span>
+</div>
+      </fieldset>
+      <fieldset>
+        <legend class="fieldset__legend">Cost</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-wage">Caregiver wage</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-wage" name="wage"
+      data-field="wage" type="number" value="16.57" step="0.01" min="0">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-private-share">Share of billed hours that are private pay</label>
+  <div class="range-row">
+    <input type="range" id="f-private-share" name="private-share" data-field="private-share" min="0" max="100" step="1" value="30">
+    <output data-out="private-share">30%</output>
+  </div>
+  <span class="field-help">Drag to model a different mix. The calculator reports the share at which overhead is covered.</span>
+</div>
+      </fieldset>
+      <details>
+        <summary class="field-label" style="cursor:pointer">Adjust employment cost assumptions</summary>
+        <div class="tool-form" style="margin-top:12px">
+<fieldset>
+  <legend class="fieldset__legend">Employment cost</legend>
+  <div class="field-group">
+  <label class="field-label" for="f-payroll-taxes">Employer payroll taxes</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-payroll-taxes" name="payroll-taxes"
+      data-field="payroll-taxes" type="number" value="10.5" step="0.01" min="0" aria-describedby="f-payroll-taxes-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-payroll-taxes-help">Employer FICA 7.65% + FUTA 0.6% + state unemployment insurance. The default 10.5% is a planning figure; your state UI rate can move it a lot.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-workers-comp">Workers' compensation</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-workers-comp" name="workers-comp"
+      data-field="workers-comp" type="number" value="8.5" step="0.01" min="0" aria-describedby="f-workers-comp-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-workers-comp-help">Home care is a high-rate class. Check your carrier's rate per $100 of payroll and enter it here.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-paid-travel">Paid travel / unbillable time</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-paid-travel" name="paid-travel"
+      data-field="paid-travel" type="number" value="6" step="0.01" min="0" aria-describedby="f-paid-travel-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-paid-travel-help">Paid hours that cannot be billed, as a share of billed hours (drive time, no-shows, documentation).</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-mileage">Mileage cost per billed hour</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-mileage" name="mileage"
+      data-field="mileage" type="number" value="0.7" step="0.01" min="0" aria-describedby="f-mileage-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-mileage-help">Reimbursement or vehicle cost carried by each billed hour. $0.70 is the 2025 IRS standard business rate — update it if yours differs.</span>
+</div>
+</fieldset></div>
+      </details>
+      <fieldset>
+        <legend class="fieldset__legend">Overhead and volume</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-overhead">Monthly indirect overhead</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-overhead" name="overhead"
+      data-field="overhead" type="number" value="7500" step="0.01" min="0">
+    <span class="input-affix__suffix">$</span>
+  </div>
+  
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-hours">Monthly billed hours</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-hours" name="hours"
+      data-field="hours" type="number" value="1600" step="0.01" min="0">
+    <span class="input-affix__suffix">hrs</span>
+  </div>
+  
+</div>
+      </fieldset>
+      <div class="form-actions">
+        <button class="button button--primary" type="submit">Model the mix</button>
+      </div>
+    </div>
+  </div>
+</form>
+      <div>
+        <div class="results" data-results="mix" aria-live="polite"><p>Set the rates and the mix.</p></div>
+        <div class="ad-slot" data-ad-slot="below-tool"><span class="ad-slot__label">Advertisement</span></div>
+      </div>
+    </div>
+  </div>
+</section><section class="section">
+  <div class="wrap prose">
+    <h2>Why payer mix decides whether an agency survives</h2>
+    <p>Two agencies with identical rates, wages and hours can have opposite economics. The difference is how many of their hours are private pay. Private pay in the United States runs about $35 an hour nationally, while Medicaid personal care averages $27.45 — a $7.55 gap per hour on the same caregiver doing similar work.</p>
+    <p>That gap is not free money. Private-pay hours carry marketing, assessments, family communication, credit-card fees and bad debt, and they arrive one client at a time. The point of the model is not "go all private" but "know the share at which the business covers its overhead", because below that share every extra Medicaid hour makes the loss bigger.</p>
+
+    <div class="formula">revenue/hr  = (share private x private rate) + ((1 - share private) x medicaid rate)
+margin/hr   = revenue/hr - variable cost/hr
+monthly     = margin/hr x billed hours - overhead
+break-even  = (variable cost/hr + overhead per hour - medicaid rate)
+              / (private rate - medicaid rate)</div>
+
+    <h3>Reading the bars</h3>
+    <p>The three bars compare all-Medicaid, your chosen mix and all-private. The middle bar is the one you control. If all three are negative, the problem is cost or volume, not mix: the wage is above what either payer supports at this overhead. If all-Medicaid is negative and your mix is positive, the private-pay work is quietly subsidising the Medicaid contract — which is legal, common and fragile, because a single private client leaving can flip the month.</p>
+
+    <h3>Where mix shows up in valuation</h3>
+    <p>Buyers discount agencies with heavy Medicaid concentration for exactly this reason: the rate is set by a state budget, not by the agency. A book that is 40% private pay with documented referral sources sells at a higher multiple than one at 5%, even at the same revenue. If you are building toward a sale, the mix is a strategic number, not just a monthly one.</p>
+
+    <h3>What the model leaves out</h3>
+    <ul>
+      <li>Private-pay cost of acquisition (a real number, often $200–$600 per client through referral sources or digital marketing).</li>
+      <li>Medicaid billing and compliance cost (EVV, authorisations, audits) — part of overhead, but it scales with Medicaid volume rather than total volume.</li>
+      <li>Payer-specific bad debt: Medicaid pays slowly but reliably; private pay collects fast until it doesn't.</li>
+    </ul>
+    <aside class="callout callout--warn"><p class="callout__title">Your price beats the median</p><p>Use the private-pay rate you actually charge, not the state median. A $28 private rate and a $33 Medicaid rate make the mix decision the opposite of what the medians suggest.</p></aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom:10px">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+        <span>HomeCareRateMath</span>
+      </a>
+      <p class="footer-about">Independent rate and margin calculators for U.S. home care agencies, built on KFF, BLS, CareScout and Department of Labor data. No accounts, no stored inputs, no paid rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/payer-pnl/">Payer P&amp;L calculator</a></li><li><a href="../../tools/state-rate-lookup/">State rate lookup</a></li><li><a href="../../tools/rate-wage-gap/">Rate-to-wage gap</a></li><li><a href="../../tools/payer-mix/">Payer mix break-even</a></li><li><a href="../../tools/rate-sheet/">Printable rate sheet</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../codes/">Codes and glossary</a></li>
+        <li><a href="../../resources/">Buying checklist</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HomeCareRateMath. Estimates, not quotes.</span>
+    <span>Rate data 2026 · Updated 2026-11-27 · KFF · BLS · CareScout · DOL</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

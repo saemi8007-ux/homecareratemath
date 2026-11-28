@@ -1,0 +1,1689 @@
+{
+ "meta": {
+  "updated": "2026-11-27",
+  "rateYear": 2026,
+  "sources": {
+   "medicaid": {
+    "name": "KFF, Payment Rates for Medicaid Home Care in 2026 (Appendix Table 4)",
+    "published": "2026-11-20",
+    "surveyWindow": "April-August 2026",
+    "url": "https://www.kff.org/medicaid/payment-rates-for-medicaid-home-care-in-2026/"
+   },
+   "wage": {
+    "name": "U.S. Bureau of Labor Statistics, OEWS May 2025 state estimates, occupation 31-1120 Home Health and Personal Care Aides",
+    "period": "May 2025",
+    "url": "https://www.bls.gov/oes/2025/may/oessrcst.htm"
+   },
+   "privatePay": {
+    "name": "CareScout Cost of Care Survey 2025, non-medical in-home care, state medians",
+    "surveyWindow": "July-November 2025",
+    "url": "https://www.carescout.com/cost-of-care"
+   },
+   "minimumWage": {
+    "name": "U.S. Department of Labor, Wage and Hour Division, state minimum wage laws",
+    "updated": "2026-11-05",
+    "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
+   }
+  },
+  "counts": {
+   "jurisdictions": 51,
+   "pcAgencyReported": 48,
+   "privatePayReported": 50
+  }
+ },
+ "national": {
+  "pcAgencyMedian": 27.45,
+  "pcAgencyLow": 17.74,
+  "pcAgencyHigh": 50.84,
+  "pcProviderMedian": 19.37,
+  "hhaMedian": 51.13,
+  "rnMedian": 63.81,
+  "aideMedian": 41.5,
+  "privatePayMedian": 35,
+  "aideWageNationalMedian": 17.21,
+  "reportingStatesAgency": 48
+ },
+ "defaults": {
+  "payrollTaxes": 10.5,
+  "workersComp": 8.5,
+  "paidTravel": 6,
+  "mileagePerBilledHour": 0.7,
+  "monthlyOverhead": 7500,
+  "monthlyBilledHours": 1600,
+  "targetMargin": 15
+ },
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "slug": "alabama",
+   "pcAgency": 18.0,
+   "pcProvider": null,
+   "hha": 40.0,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 27,
+   "minWage": 7.25,
+   "minWageNote": "No state minimum wage law; the federal $7.25 rate applies.",
+   "aideWageMedian": 13.39,
+   "aideWageP25": 12.59,
+   "aideWageP75": 14.51,
+   "aideEmployment": 20930,
+   "agencyUrl": "https://medicaid.alabama.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "slug": "alaska",
+   "pcAgency": 36.04,
+   "pcProvider": null,
+   "hha": 347.45,
+   "rn": 350.22,
+   "aide": 187.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 38,
+   "minWage": 14.0,
+   "minWageNote": "",
+   "aideWageMedian": 19.11,
+   "aideWageP25": 17.62,
+   "aideWageP75": 21.32,
+   "aideEmployment": 6530,
+   "agencyUrl": "https://health.alaska.gov/dpa/Pages/default.aspx",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "slug": "arizona",
+   "pcAgency": 24.92,
+   "pcProvider": 24.8,
+   "hha": 52.4,
+   "rn": 71.21,
+   "aide": 71.12,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 38,
+   "minWage": 15.15,
+   "minWageNote": "",
+   "aideWageMedian": 17.51,
+   "aideWageP25": 16.14,
+   "aideWageP75": 18.57,
+   "aideEmployment": 74540,
+   "agencyUrl": "https://www.azahcccs.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "pcAgency": 20.48,
+   "pcProvider": 20.48,
+   "hha": 30.16,
+   "rn": 56.0,
+   "aide": 15.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 25,
+   "minWage": 11.0,
+   "minWageNote": "Applies to employers with 4 or more employees.",
+   "aideWageMedian": 13.3,
+   "aideWageP25": 12.61,
+   "aideWageP75": 14.06,
+   "aideEmployment": 19840,
+   "agencyUrl": "https://humanservices.arkansas.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "slug": "california",
+   "pcAgency": 33.26,
+   "pcProvider": 19.37,
+   "hha": 49.86,
+   "rn": 41.43,
+   "aide": 38.57,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 40,
+   "minWage": 16.9,
+   "minWageNote": "",
+   "aideWageMedian": 16.5,
+   "aideWageP25": 16.5,
+   "aideWageP75": 17.57,
+   "aideEmployment": 970150,
+   "agencyUrl": "https://www.dhcs.ca.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "slug": "colorado",
+   "pcAgency": 26.32,
+   "pcProvider": 17.0,
+   "hha": null,
+   "rn": null,
+   "aide": 22.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": []
+   },
+   "privatePay": 42,
+   "minWage": 15.16,
+   "minWageNote": "Applies to retail and service, commercial support, food and beverage, and health and medical industries.",
+   "aideWageMedian": 18.53,
+   "aideWageP25": 17.85,
+   "aideWageP75": 20.85,
+   "aideEmployment": 44650,
+   "agencyUrl": "https://hcpf.colorado.gov/",
+   "primarySource": {
+    "label": "Colorado HCPF, HCBS rates breakout (Denver)",
+    "url": "https://hcpf.colorado.gov/sites/hcpf/files/HCBS%20Rates%20Breakout%20Denver%20v1.0.pdf"
+   },
+   "notes": []
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "pcAgency": 25.52,
+   "pcProvider": null,
+   "hha": 34.53,
+   "rn": 55.68,
+   "aide": 32.92,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 36,
+   "minWage": 16.94,
+   "minWageNote": "",
+   "aideWageMedian": 18.75,
+   "aideWageP25": 17.07,
+   "aideWageP75": 21.27,
+   "aideEmployment": 49510,
+   "agencyUrl": "https://portal.ct.gov/dss",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "slug": "delaware",
+   "pcAgency": 31.99,
+   "pcProvider": 21.19,
+   "hha": 163.93,
+   "rn": 196.28,
+   "aide": 42.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 35,
+   "minWage": 15.0,
+   "minWageNote": "",
+   "aideWageMedian": 16.5,
+   "aideWageP25": 15.0,
+   "aideWageP75": 17.96,
+   "aideEmployment": 11820,
+   "agencyUrl": "https://dhss.delaware.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "pcAgency": 30.76,
+   "pcProvider": 21.11,
+   "hha": 30.76,
+   "rn": 75.56,
+   "aide": 21.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": null,
+   "minWage": 18.4,
+   "minWageNote": "",
+   "aideWageMedian": 20.53,
+   "aideWageP25": 19.26,
+   "aideWageP75": 20.8,
+   "aideEmployment": 12810,
+   "agencyUrl": "https://dhcf.dc.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "slug": "florida",
+   "pcAgency": null,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [
+     "not-reported"
+    ],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 32,
+   "minWage": 15.0,
+   "minWageNote": "",
+   "aideWageMedian": 16.25,
+   "aideWageP25": 15.16,
+   "aideWageP75": 17.25,
+   "aideEmployment": 90170,
+   "agencyUrl": "https://ahca.myflorida.com/",
+   "primarySource": null,
+   "notes": [
+    "Florida did not respond to the 2026 KFF survey; no rates are reported here."
+   ]
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "slug": "georgia",
+   "pcAgency": 31.33,
+   "pcProvider": 27.04,
+   "hha": null,
+   "rn": 48.0,
+   "aide": 16.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 32,
+   "minWage": 5.15,
+   "minWageNote": "State rate is $5.15, but employers covered by the FLSA must pay the federal $7.25.",
+   "aideWageMedian": 14.07,
+   "aideWageP25": 13.05,
+   "aideWageP75": 16.76,
+   "aideEmployment": 50870,
+   "agencyUrl": "https://medicaid.georgia.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "pcAgency": 50.84,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 41,
+   "minWage": 16.0,
+   "minWageNote": "",
+   "aideWageMedian": 18.32,
+   "aideWageP25": 17.18,
+   "aideWageP75": 20.95,
+   "aideEmployment": 6150,
+   "agencyUrl": "https://medquest.hawaii.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "slug": "idaho",
+   "pcAgency": 24.44,
+   "pcProvider": null,
+   "hha": 161.66,
+   "rn": 193.99,
+   "aide": 78.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 38,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 16.72,
+   "aideWageP25": 14.11,
+   "aideWageP75": 17.88,
+   "aideEmployment": 20770,
+   "agencyUrl": "https://healthandwelfare.idaho.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "slug": "illinois",
+   "pcAgency": 27.9,
+   "pcProvider": 21.5,
+   "hha": 111.0,
+   "rn": 57.78,
+   "aide": 111.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 36,
+   "minWage": 15.0,
+   "minWageNote": "Applies to employers with 4 or more employees.",
+   "aideWageMedian": 18.3,
+   "aideWageP25": 17.7,
+   "aideWageP75": 18.61,
+   "aideEmployment": 134100,
+   "agencyUrl": "https://hfs.illinois.gov/",
+   "primarySource": {
+    "label": "Illinois HFS, HCBS payment rate disclosure",
+    "url": "https://www.dhs.state.il.us/page.aspx?item=179327"
+   },
+   "notes": [
+    "The state reported at least one rate on a non-hourly basis; treat the agency rate as a rough hourly equivalent."
+   ]
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "slug": "indiana",
+   "pcAgency": 34.36,
+   "pcProvider": 34.36,
+   "hha": 41.86,
+   "rn": 68.39,
+   "aide": 37.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 35,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 16.86,
+   "aideWageP25": 14.92,
+   "aideWageP75": 17.63,
+   "aideEmployment": 57050,
+   "agencyUrl": "https://www.in.gov/fssa/ompp/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "slug": "iowa",
+   "pcAgency": 23.84,
+   "pcProvider": 15.44,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 41,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 17.34,
+   "aideWageP25": 16.14,
+   "aideWageP75": 19.05,
+   "aideEmployment": 25800,
+   "agencyUrl": "https://hhs.iowa.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "slug": "kansas",
+   "pcAgency": 19.96,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 34,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 15.03,
+   "aideWageP25": 14.06,
+   "aideWageP75": 16.95,
+   "aideEmployment": 25350,
+   "agencyUrl": "https://www.kdhe.ks.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "pcAgency": 26.92,
+   "pcProvider": 44.36,
+   "hha": 148.93,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 32,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 17.52,
+   "aideWageP25": 14.88,
+   "aideWageP75": 21.85,
+   "aideEmployment": 31260,
+   "agencyUrl": "https://chfs.ky.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "pcAgency": 18.52,
+   "pcProvider": 18.52,
+   "hha": 46.57,
+   "rn": 61.65,
+   "aide": 46.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 26,
+   "minWage": 7.25,
+   "minWageNote": "No state minimum wage law; the federal $7.25 rate applies.",
+   "aideWageMedian": 10.83,
+   "aideWageP25": 10.0,
+   "aideWageP75": 13.03,
+   "aideEmployment": 45060,
+   "agencyUrl": "https://ldh.la.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "slug": "maine",
+   "pcAgency": 34.44,
+   "pcProvider": null,
+   "hha": null,
+   "rn": 65.92,
+   "aide": 71.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 44,
+   "minWage": 15.1,
+   "minWageNote": "",
+   "aideWageMedian": 18.55,
+   "aideWageP25": 17.59,
+   "aideWageP75": 20.99,
+   "aideEmployment": 18630,
+   "agencyUrl": "https://www.maine.gov/dhhs/oms",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "slug": "maryland",
+   "pcAgency": 38.09,
+   "pcProvider": 38.27,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 35,
+   "minWage": 15.0,
+   "minWageNote": "",
+   "aideWageMedian": 18.29,
+   "aideWageP25": 17.06,
+   "aideWageP75": 20.74,
+   "aideEmployment": 46560,
+   "agencyUrl": "https://health.maryland.gov/mmcp/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "pcAgency": 38.92,
+   "pcProvider": 20.0,
+   "hha": 40.56,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "partial"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 40,
+   "minWage": 15.0,
+   "minWageNote": "",
+   "aideWageMedian": 19.67,
+   "aideWageP25": 19.06,
+   "aideWageP75": 21.03,
+   "aideEmployment": 117940,
+   "agencyUrl": "https://www.mass.gov/orgs/masshealth",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "slug": "michigan",
+   "pcAgency": 27.0,
+   "pcProvider": 17.13,
+   "hha": null,
+   "rn": 89.09,
+   "aide": 57.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 35,
+   "minWage": 13.73,
+   "minWageNote": "Scheduled to rise to $15.00 on 2027-01-01.",
+   "aideWageMedian": 16.83,
+   "aideWageP25": 14.69,
+   "aideWageP75": 17.81,
+   "aideEmployment": 95020,
+   "agencyUrl": "https://www.michigan.gov/mdhhs",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "pcAgency": null,
+   "pcProvider": null,
+   "hha": null,
+   "rn": 51.4,
+   "aide": 78.13,
+   "flags": {
+    "pcAgency": [
+     "not-reported"
+    ],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 44,
+   "minWage": 11.41,
+   "minWageNote": "",
+   "aideWageMedian": 18.45,
+   "aideWageP25": 17.6,
+   "aideWageP75": 21.07,
+   "aideEmployment": 128680,
+   "agencyUrl": "https://mn.gov/dhs/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "pcAgency": 19.85,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 24,
+   "minWage": 7.25,
+   "minWageNote": "No state minimum wage law; the federal $7.25 rate applies.",
+   "aideWageMedian": 11.47,
+   "aideWageP25": 11.09,
+   "aideWageP75": 13.12,
+   "aideEmployment": 21800,
+   "agencyUrl": "https://medicaid.ms.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "slug": "missouri",
+   "pcAgency": 36.16,
+   "pcProvider": null,
+   "hha": 137.61,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 33,
+   "minWage": 15.0,
+   "minWageNote": "",
+   "aideWageMedian": 15.9,
+   "aideWageP25": 13.75,
+   "aideWageP75": 17.82,
+   "aideEmployment": 94810,
+   "agencyUrl": "https://dss.mo.gov/mhd/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "slug": "montana",
+   "pcAgency": 36.76,
+   "pcProvider": 19.5,
+   "hha": 82.16,
+   "rn": 82.16,
+   "aide": 41.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 38,
+   "minWage": 10.85,
+   "minWageNote": "Businesses with gross annual sales of $110,000 or less may pay $4.00.",
+   "aideWageMedian": 17.61,
+   "aideWageP25": 14.95,
+   "aideWageP75": 20.73,
+   "aideEmployment": 10400,
+   "agencyUrl": "https://dphhs.mt.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "pcAgency": 31.33,
+   "pcProvider": 16.55,
+   "hha": 55.33,
+   "rn": 40.75,
+   "aide": 25.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 36,
+   "minWage": 15.0,
+   "minWageNote": "Applies to employers with 4 or more employees.",
+   "aideWageMedian": 17.38,
+   "aideWageP25": 16.47,
+   "aideWageP75": 18.54,
+   "aideEmployment": 13660,
+   "agencyUrl": "https://dhhs.ne.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "slug": "nevada",
+   "pcAgency": 25.0,
+   "pcProvider": 16.0,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 37,
+   "minWage": 12.0,
+   "minWageNote": "",
+   "aideWageMedian": 16.19,
+   "aideWageP25": 13.96,
+   "aideWageP75": 16.77,
+   "aideEmployment": 17940,
+   "agencyUrl": "https://dhcfp.nv.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "pcAgency": 32.0,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 40,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 18.64,
+   "aideWageP25": 17.4,
+   "aideWageP75": 21.76,
+   "aideEmployment": 9440,
+   "agencyUrl": "https://www.dhhs.nh.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "pcAgency": 26.68,
+   "pcProvider": null,
+   "hha": 52.52,
+   "rn": 63.0,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 38,
+   "minWage": 15.92,
+   "minWageNote": "$15.23 for employers with fewer than 6 employees and seasonal employment.",
+   "aideWageMedian": 17.83,
+   "aideWageP25": 16.67,
+   "aideWageP75": 21.43,
+   "aideEmployment": 117080,
+   "agencyUrl": "https://www.nj.gov/humanservices/dmahs/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "pcAgency": 21.17,
+   "pcProvider": 16.69,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 30,
+   "minWage": 12.0,
+   "minWageNote": "",
+   "aideWageMedian": 13.71,
+   "aideWageP25": 12.97,
+   "aideWageP75": 14.77,
+   "aideEmployment": 38910,
+   "agencyUrl": "https://www.hsd.state.nm.us/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "slug": "new-york",
+   "pcAgency": 36.31,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 35,
+   "minWage": 16.0,
+   "minWageNote": "$17.00 in New York City, Nassau, Suffolk and Westchester counties.",
+   "aideWageMedian": 19.05,
+   "aideWageP25": 18.59,
+   "aideWageP75": 21.05,
+   "aideEmployment": 663140,
+   "agencyUrl": "https://www.health.ny.gov/health_care/medicaid/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "pcAgency": 23.84,
+   "pcProvider": 23.84,
+   "hha": 111.86,
+   "rn": 113.86,
+   "aide": 59.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 30,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 15.02,
+   "aideWageP25": 13.65,
+   "aideWageP75": 17.08,
+   "aideEmployment": 58880,
+   "agencyUrl": "https://medicaid.ncdhhs.gov/",
+   "primarySource": {
+    "label": "North Carolina DHHS, CY2025 HCBS payment rate disclosure analysis",
+    "url": "https://medicaid.ncdhhs.gov/cy2025-hcbs-payment-rate-disclosure-analysis/open"
+   },
+   "notes": []
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "pcAgency": 37.6,
+   "pcProvider": 19.0,
+   "hha": 267.79,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 34,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 18.96,
+   "aideWageP25": 17.84,
+   "aideWageP75": 22.02,
+   "aideEmployment": 7730,
+   "agencyUrl": "https://www.hhs.nd.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "slug": "ohio",
+   "pcAgency": 33.36,
+   "pcProvider": 29.48,
+   "hha": 37.43,
+   "rn": 61.19,
+   "aide": 23.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 34,
+   "minWage": 11.0,
+   "minWageNote": "$7.25 for employers with annual gross receipts under $405,000.",
+   "aideWageMedian": 16.57,
+   "aideWageP25": 14.49,
+   "aideWageP75": 17.64,
+   "aideEmployment": 106940,
+   "agencyUrl": "https://medicaid.ohio.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "pcAgency": 26.32,
+   "pcProvider": 12.47,
+   "hha": null,
+   "rn": 68.58,
+   "aide": 31.06,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 33,
+   "minWage": 7.25,
+   "minWageNote": "$2.00 for employers not covered; the federal rate applies to covered employers.",
+   "aideWageMedian": 13.32,
+   "aideWageP25": 12.38,
+   "aideWageP75": 14.55,
+   "aideEmployment": 20310,
+   "agencyUrl": "https://oklahoma.gov/ohca.html",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "slug": "oregon",
+   "pcAgency": 39.4,
+   "pcProvider": 21.25,
+   "hha": null,
+   "rn": 268.05,
+   "aide": 78.78,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "varies"
+    ],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 40,
+   "minWage": 15.55,
+   "minWageNote": "$16.80 in the Portland metro area, $14.55 in non-urban counties.",
+   "aideWageMedian": 21.35,
+   "aideWageP25": 18.94,
+   "aideWageP75": 23.25,
+   "aideEmployment": 42330,
+   "agencyUrl": "https://www.oregon.gov/oha/hsd/ohp/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "pcAgency": 20.98,
+   "pcProvider": 15.69,
+   "hha": 88.0,
+   "rn": 88.0,
+   "aide": 46.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": []
+   },
+   "privatePay": 34,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 14.14,
+   "aideWageP25": 13.65,
+   "aideWageP75": 16.55,
+   "aideEmployment": 257370,
+   "agencyUrl": "https://www.dhs.pa.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "pcAgency": 41.6,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 40,
+   "minWage": 16.0,
+   "minWageNote": "",
+   "aideWageMedian": 21.0,
+   "aideWageP25": 18.5,
+   "aideWageP75": 21.96,
+   "aideEmployment": 7490,
+   "agencyUrl": "https://eohhs.ri.gov/",
+   "primarySource": {
+    "label": "Rhode Island EOHHS, HCBS payment rate disclosure (July 2026)",
+    "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2026-07/HCBS%20Payment%20Rate%20Disclosure.pdf"
+   },
+   "notes": []
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "pcAgency": 25.0,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 31,
+   "minWage": 7.25,
+   "minWageNote": "No state minimum wage law; the federal $7.25 rate applies.",
+   "aideWageMedian": 14.48,
+   "aideWageP25": 13.44,
+   "aideWageP75": 16.33,
+   "aideEmployment": 40750,
+   "agencyUrl": "https://www.scdhhs.gov/",
+   "primarySource": null,
+   "notes": [
+    "Personal care agency rate is the state's 2025 figure, used with the state's permission."
+   ]
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "pcAgency": 44.08,
+   "pcProvider": 19.23,
+   "hha": 92.87,
+   "rn": 91.52,
+   "aide": 44.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 44,
+   "minWage": 11.85,
+   "minWageNote": "",
+   "aideWageMedian": 18.15,
+   "aideWageP25": 17.5,
+   "aideWageP75": 20.96,
+   "aideEmployment": 4210,
+   "agencyUrl": "https://dss.sd.gov/",
+   "primarySource": {
+    "label": "South Dakota DSS, HOPE waiver fee schedule (effective 2026-07-01)",
+    "url": "https://dss.sd.gov/docs/medicaid/providers/feeschedules/HCBS_Waiver_Services/HOPE_Waiver_Current.pdf"
+   },
+   "notes": []
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "pcAgency": 26.36,
+   "pcProvider": 15.6,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 31,
+   "minWage": 7.25,
+   "minWageNote": "No state minimum wage law; the federal $7.25 rate applies.",
+   "aideWageMedian": 15.45,
+   "aideWageP25": 14.39,
+   "aideWageP75": 16.96,
+   "aideEmployment": 35950,
+   "agencyUrl": "https://www.tn.gov/tenncare/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "slug": "texas",
+   "pcAgency": 17.74,
+   "pcProvider": null,
+   "hha": 20.1,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 30,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 11.65,
+   "aideWageP25": 10.97,
+   "aideWageP75": 13.23,
+   "aideEmployment": 329590,
+   "agencyUrl": "https://www.hhs.texas.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "slug": "utah",
+   "pcAgency": null,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [
+     "not-reported"
+    ],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 39,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 17.25,
+   "aideWageP25": 16.28,
+   "aideWageP75": 18.67,
+   "aideEmployment": 17130,
+   "agencyUrl": "https://medicaid.utah.gov/",
+   "primarySource": null,
+   "notes": [
+    "Utah did not report a personal care agency rate to the 2026 KFF survey."
+   ]
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "slug": "vermont",
+   "pcAgency": 39.48,
+   "pcProvider": 18.05,
+   "hha": null,
+   "rn": 140.69,
+   "aide": 64.0,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 45,
+   "minWage": 14.42,
+   "minWageNote": "",
+   "aideWageMedian": 20.0,
+   "aideWageP25": 17.37,
+   "aideWageP75": 22.31,
+   "aideEmployment": 7700,
+   "agencyUrl": "https://dvha.vermont.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "slug": "virginia",
+   "pcAgency": 20.23,
+   "pcProvider": 17.97,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 35,
+   "minWage": 12.77,
+   "minWageNote": "",
+   "aideWageMedian": 14.57,
+   "aideWageP25": 13.66,
+   "aideWageP75": 17.24,
+   "aideEmployment": 70070,
+   "agencyUrl": "https://www.dmas.virginia.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "slug": "washington",
+   "pcAgency": 42.92,
+   "pcProvider": null,
+   "hha": 64.62,
+   "rn": 64.62,
+   "aide": 64.62,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [],
+    "aide": []
+   },
+   "privatePay": 45,
+   "minWage": 17.13,
+   "minWageNote": "",
+   "aideWageMedian": 22.95,
+   "aideWageP25": 21.45,
+   "aideWageP75": 23.38,
+   "aideEmployment": 103260,
+   "agencyUrl": "https://www.hca.wa.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "pcAgency": 27.0,
+   "pcProvider": null,
+   "hha": null,
+   "rn": null,
+   "aide": null,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "not-reported"
+    ],
+    "rn": [
+     "not-reported"
+    ],
+    "aide": [
+     "not-reported"
+    ]
+   },
+   "privatePay": 30,
+   "minWage": 8.75,
+   "minWageNote": "Applies to employers with 6 or more employees at one location.",
+   "aideWageMedian": 13.47,
+   "aideWageP25": 11.32,
+   "aideWageP75": 14.11,
+   "aideEmployment": 18890,
+   "agencyUrl": "https://dhhr.wv.gov/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "pcAgency": 25.04,
+   "pcProvider": null,
+   "hha": 117.86,
+   "rn": 37.76,
+   "aide": 45.69,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [
+     "non-hourly"
+    ],
+    "rn": [],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 36,
+   "minWage": 7.25,
+   "minWageNote": "",
+   "aideWageMedian": 17.47,
+   "aideWageP25": 14.69,
+   "aideWageP75": 18.49,
+   "aideEmployment": 82430,
+   "agencyUrl": "https://www.dhs.wisconsin.gov/medicaid/",
+   "primarySource": null,
+   "notes": []
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "pcAgency": 29.21,
+   "pcProvider": null,
+   "hha": 44.5,
+   "rn": 120.91,
+   "aide": 54.74,
+   "flags": {
+    "pcAgency": [],
+    "pcProvider": [
+     "not-reported"
+    ],
+    "hha": [],
+    "rn": [
+     "non-hourly"
+    ],
+    "aide": [
+     "non-hourly"
+    ]
+   },
+   "privatePay": 46,
+   "minWage": 5.15,
+   "minWageNote": "State rate is $5.15; employers covered by the FLSA must pay the federal $7.25.",
+   "aideWageMedian": 15.96,
+   "aideWageP25": 14.53,
+   "aideWageP75": 17.93,
+   "aideEmployment": 3410,
+   "agencyUrl": "https://health.wyo.gov/",
+   "primarySource": null,
+   "notes": []
+  }
+ ]
+}

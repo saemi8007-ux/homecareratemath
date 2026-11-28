@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saemi8007-ux.github.io/homecareratemath/sitemap.xml

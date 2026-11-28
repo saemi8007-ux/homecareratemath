@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicaid payer P&L and margin calculator for home care agencies | HomeCareRateMath</title>
+<meta name="description" content="Enter your state Medicaid rate, caregiver wage and overhead to see margin per billed hour, monthly margin, break-even rate and break-even hours.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/homecareratemath/tools/payer-pnl/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeCareRateMath">
+<meta property="og:title" content="Medicaid payer P&L and margin calculator for home care agencies | HomeCareRateMath">
+<meta property="og:description" content="Enter your state Medicaid rate, caregiver wage and overhead to see margin per billed hour, monthly margin, break-even rate and break-even hours.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/homecareratemath/tools/payer-pnl/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Medicaid payer P&L and margin calculator for home care agencies | HomeCareRateMath">
+<meta name="twitter:description" content="Enter your state Medicaid rate, caregiver wage and overhead to see margin per billed hour, monthly margin, break-even rate and break-even hours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230d3b3d%22/%3E%3Cpath%20d%3D%22M8%2020.5h3.2v-6.2H8zM14.4%2020.5h3.2V8h-3.2zM20.8%2020.5H24v-4.1h-3.2z%22%20fill%3D%22%23f1e6cf%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HomeCareRateMath", "url": "https://saemi8007-ux.github.io/homecareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Payer P&L and margin calculator", "url": "https://saemi8007-ux.github.io/homecareratemath/tools/payer-pnl/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Enter your state Medicaid rate, caregiver wage and overhead to see margin per billed hour, monthly margin, break-even rate and break-even hours.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the calculator include workers' compensation?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — workers' comp is one of the four employment cost inputs, with an 8.5% default you should replace with your carrier's rate per $100 of payroll."}}, {"@type": "Question", "name": "Why is the margin lower than rate minus wage?", "acceptedAnswer": {"@type": "Answer", "text": "Because a billed hour carries paid but unbillable travel time, employer payroll taxes, workers' comp, mileage and a share of fixed overhead. Rate minus wage is gross spread, not margin."}}, {"@type": "Question", "name": "Is my data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs in your browser and nothing is transmitted or stored on a server."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/homecareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/homecareratemath/tools/"}, {"@type": "ListItem", "position": 3, "name": "Payer P&L calculator"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+      <span>HomeCareRateMath<small>home care rate math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">State rates</a><a href="../../guides/">Guides</a><a href="../../codes/">Codes</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Payer P&L calculator</li></ol></nav></div>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="tool-layout">
+      <form class="panel" data-calculator="pl" novalidate>
+  <div class="panel__head"><h2>Your numbers</h2><span>runs on your device</span></div>
+  <div class="panel__body">
+    <div class="tool-form">
+      <fieldset>
+        <legend class="fieldset__legend">Payer and rate</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-state">State</label>
+  <select class="select" id="f-state" name="state" data-field="state" aria-describedby="f-state-help"><option value="US" selected>United States — KFF median</option></select>
+  <span class="field-help" id="f-state-help">Changing the state loads that state's KFF 2026 average rate and BLS median aide wage. You can overwrite both.</span>
+</div>
+        <p class="field-help" data-hint="state"></p>
+        <div class="field-group">
+  <label class="field-label" for="f-payer">Payer</label>
+  <select class="select" id="f-payer" name="payer" data-field="payer" aria-describedby="f-payer-help"><option value="medicaid">Medicaid — fee-for-service, MCO or waiver</option><option value="private">Private pay</option><option value="other">Other (VA, LTC insurance, county contract)</option></select>
+  <span class="field-help" id="f-payer-help">Medicaid loads the state average agency rate; private pay loads the CareScout state median.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-rate">Rate paid to the agency</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-rate" name="rate"
+      data-field="rate" type="number" value="27.45" step="0.01" min="0" aria-describedby="f-rate-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-rate-help">Dollars per billed hour. Use the rate on your MCO contract or state fee schedule, not the rate in this page's table if yours differs.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-wage">Caregiver wage</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-wage" name="wage"
+      data-field="wage" type="number" value="17.21" step="0.01" min="0" aria-describedby="f-wage-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-wage-help">The hourly wage you pay, before employer taxes and benefits.</span>
+</div>
+      </fieldset>
+
+      <details>
+        <summary class="field-label" style="cursor:pointer">Adjust employment cost assumptions</summary>
+        <div class="tool-form" style="margin-top:12px">
+          
+<fieldset>
+  <legend class="fieldset__legend">Employment cost</legend>
+  <div class="field-group">
+  <label class="field-label" for="f-payroll-taxes">Employer payroll taxes</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-payroll-taxes" name="payroll-taxes"
+      data-field="payroll-taxes" type="number" value="10.5" step="0.01" min="0" aria-describedby="f-payroll-taxes-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-payroll-taxes-help">Employer FICA 7.65% + FUTA 0.6% + state unemployment insurance. The default 10.5% is a planning figure; your state UI rate can move it a lot.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-workers-comp">Workers' compensation</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-workers-comp" name="workers-comp"
+      data-field="workers-comp" type="number" value="8.5" step="0.01" min="0" aria-describedby="f-workers-comp-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-workers-comp-help">Home care is a high-rate class. Check your carrier's rate per $100 of payroll and enter it here.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-paid-travel">Paid travel / unbillable time</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-paid-travel" name="paid-travel"
+      data-field="paid-travel" type="number" value="6" step="0.01" min="0" aria-describedby="f-paid-travel-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-paid-travel-help">Paid hours that cannot be billed, as a share of billed hours (drive time, no-shows, documentation).</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-mileage">Mileage cost per billed hour</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-mileage" name="mileage"
+      data-field="mileage" type="number" value="0.7" step="0.01" min="0" aria-describedby="f-mileage-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-mileage-help">Reimbursement or vehicle cost carried by each billed hour. $0.70 is the 2025 IRS standard business rate — update it if yours differs.</span>
+</div>
+</fieldset>
+        </div>
+      </details>
+
+      <fieldset>
+        <legend class="fieldset__legend">Volume and overhead</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-overhead">Monthly indirect overhead</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-overhead" name="overhead"
+      data-field="overhead" type="number" value="7500" step="0.01" min="0" aria-describedby="f-overhead-help">
+    <span class="input-affix__suffix">$</span>
+  </div>
+  <span class="field-help" id="f-overhead-help">Rent, schedulers, software, insurance, billing, owner salary — everything not already in the hourly wage. Total, not per hour.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-hours">Monthly billed hours</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-hours" name="hours"
+      data-field="hours" type="number" value="1600" step="0.01" min="0" aria-describedby="f-hours-help">
+    <span class="input-affix__suffix">hrs</span>
+  </div>
+  <span class="field-help" id="f-hours-help">Hours you can invoice in a month. A 40-hour caregiver at 37.5 billable hours is about 163 a month; ten of them is about 1,630.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-target-margin">Target operating margin</label>
+  <div class="range-row">
+    <input type="range" id="f-target-margin" name="target-margin" data-field="target-margin" min="0" max="40" step="1" value="15">
+    <output data-out="target-margin">15%</output>
+  </div>
+  <span class="field-help">What you want left after labor, mileage and overhead. Home care agencies commonly plan 8–15%; anything above 20% is ambitious at Medicaid rates.</span>
+</div>
+      </fieldset>
+
+      <div class="form-actions">
+        <button class="button button--primary" type="submit">Calculate margin</button>
+        <a class="button button--ghost" href="../rate-sheet/">Build a rate sheet</a>
+      </div>
+    </div>
+  </div>
+</form>
+      <div>
+        <div class="results" data-results="pl" aria-live="polite">
+  <p>Enter a rate and a wage to see the margin.</p>
+</div>
+        <div class="ad-slot" data-ad-slot="below-tool"><span class="ad-slot__label">Advertisement</span></div>
+      </div>
+    </div>
+  </div>
+</section><section class="section">
+  <div class="wrap prose">
+    <h2>What this calculator answers</h2>
+    <p>Home care agencies rarely fail because the rate looks small. They fail because the gap between the rate and the true cost of a <em>billed</em> hour is invisible until payroll week. This calculator puts the four costs owners most often leave out onto one line:</p>
+    <ol>
+      <li><strong>Paid travel and unbillable time.</strong> A caregiver paid for 40 hours who bills 37.5 produces 37.5 hours of revenue for 40 hours of wages. Every billed hour therefore carries about 6.7% more wage cost than the hourly rate suggests — more if drive time is long.</li>
+      <li><strong>Employer payroll taxes.</strong> FICA at 7.65% plus FUTA and state unemployment insurance. The default 10.5% is a planning figure; a state with a tired UI trust fund can be several points higher.</li>
+      <li><strong>Workers' compensation.</strong> Non-medical home care sits in a high-rate class. At 8.5% of payroll, a $16 wage adds $1.36 an hour before any benefit.</li>
+      <li><strong>Indirect overhead per billed hour.</strong> $7,500 a month across 1,600 billed hours is $4.69 an hour — often more than the margin on a Medicaid hour.</li>
+    </ol>
+
+    <h3>How to read the result</h3>
+    <p><strong>Margin per billed hour</strong> is the money left from one hour of care after wage, burden, mileage and overhead. <strong>Break-even rate</strong> is the rate at which that margin is zero — the number to bring to a rate negotiation. <strong>Rate for a target margin</strong> is what the state or MCO would have to pay for the agency to keep, say, 12%.</p>
+
+    <div class="formula">variable cost/hr = wage x (1 + paid travel %) x (1 + payroll taxes % + workers' comp %)
+                  + mileage per billed hour
+cost/hr         = variable cost/hr + (monthly overhead / monthly billed hours)
+margin/hr       = rate - cost/hr
+break-even rate = cost/hr
+rate at margin  = cost/hr / (1 - target margin)</div>
+
+    <p>The same arithmetic runs the other way: if the state pays $23.50 and the local market wage for aides is $17, the calculator tells you the margin you are actually running before you agree to take on the referral source.</p>
+
+    <h3>Three mistakes this model prevents</h3>
+    <ul>
+      <li><strong>Comparing a Medicaid rate with a private-pay rate.</strong> They are different products: private pay carries marketing cost and unpaid assessment time, Medicaid carries billing and compliance cost. Compare margin per hour, not rate per hour.</li>
+      <li><strong>Growing into a loss.</strong> If the margin per billed hour is negative, more hours lose more money. The break-even hours figure shows the volume at which a thin positive margin starts paying for overhead — and the point below which it never does.</li>
+      <li><strong>Pricing a wage increase from the wage alone.</strong> A $1 raise costs about $1.26 per billed hour once travel and burden are included, and more if it pushes you into a higher workers' comp tier.</li>
+    </ul>
+
+    <aside class="callout callout--note"><p class="callout__title">Your numbers do not leave this page</p><p>All figures stay in your browser. Nothing is sent anywhere, there is no account, and the values are gone when you close the tab (except the rate-sheet scenario you save on purpose).</p></aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom:10px">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+        <span>HomeCareRateMath</span>
+      </a>
+      <p class="footer-about">Independent rate and margin calculators for U.S. home care agencies, built on KFF, BLS, CareScout and Department of Labor data. No accounts, no stored inputs, no paid rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/payer-pnl/">Payer P&amp;L calculator</a></li><li><a href="../../tools/state-rate-lookup/">State rate lookup</a></li><li><a href="../../tools/rate-wage-gap/">Rate-to-wage gap</a></li><li><a href="../../tools/payer-mix/">Payer mix break-even</a></li><li><a href="../../tools/rate-sheet/">Printable rate sheet</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../codes/">Codes and glossary</a></li>
+        <li><a href="../../resources/">Buying checklist</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HomeCareRateMath. Estimates, not quotes.</span>
+    <span>Rate data 2026 · Updated 2026-11-27 · KFF · BLS · CareScout · DOL</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

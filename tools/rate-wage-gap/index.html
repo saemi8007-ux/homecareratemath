@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate-to-wage gap calculator: what wage can a Medicaid rate support? | HomeCareRateMath</title>
+<meta name="description" content="Find the rate a wage requires, or the wage a rate can pay, after payroll taxes, workers' comp and paid travel time — then compare it with the BLS market wage.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/homecareratemath/tools/rate-wage-gap/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeCareRateMath">
+<meta property="og:title" content="Rate-to-wage gap calculator: what wage can a Medicaid rate support? | HomeCareRateMath">
+<meta property="og:description" content="Find the rate a wage requires, or the wage a rate can pay, after payroll taxes, workers' comp and paid travel time — then compare it with the BLS market wage.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/homecareratemath/tools/rate-wage-gap/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Rate-to-wage gap calculator: what wage can a Medicaid rate support? | HomeCareRateMath">
+<meta name="twitter:description" content="Find the rate a wage requires, or the wage a rate can pay, after payroll taxes, workers' comp and paid travel time — then compare it with the BLS market wage.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230d3b3d%22/%3E%3Cpath%20d%3D%22M8%2020.5h3.2v-6.2H8zM14.4%2020.5h3.2V8h-3.2zM20.8%2020.5H24v-4.1h-3.2z%22%20fill%3D%22%23f1e6cf%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HomeCareRateMath", "url": "https://saemi8007-ux.github.io/homecareratemath/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rate-to-wage gap calculator", "url": "https://saemi8007-ux.github.io/homecareratemath/tools/rate-wage-gap/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Find the rate a wage requires, or the wage a rate can pay, after payroll taxes, workers' comp and paid travel time — then compare it with the BLS market wage.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a typical margin target?", "acceptedAnswer": {"@type": "Answer", "text": "Home care agencies commonly plan 8–15% operating margin. At Medicaid rates, 15% often leaves no room for the market wage, which is the point of the calculation."}}, {"@type": "Question", "name": "Should I use the state average or my contract rate?", "acceptedAnswer": {"@type": "Answer", "text": "Your contract rate. The state average is a starting hypothesis; the MCO contract or state fee schedule is what you are actually paid."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/homecareratemath/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/homecareratemath/tools/"}, {"@type": "ListItem", "position": 3, "name": "Rate-to-wage gap"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+      <span>HomeCareRateMath<small>home care rate math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">State rates</a><a href="../../guides/">Guides</a><a href="../../codes/">Codes</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Rate-to-wage gap</li></ol></nav></div>
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="tool-layout">
+      <form class="panel" data-calculator="gap" novalidate>
+  <div class="panel__head"><h2>Your numbers</h2><span>runs on your device</span></div>
+  <div class="panel__body">
+    <div class="tool-form">
+      <fieldset>
+        <legend class="fieldset__legend">The rate</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-state">State</label>
+  <select class="select" id="f-state" name="state" data-field="state" aria-describedby="f-state-help"><option value="US">United States — KFF median</option></select>
+  <span class="field-help" id="f-state-help">Loads the state's KFF 2026 agency rate and BLS median aide wage.</span>
+</div>
+        <p class="field-help" data-hint="gap-state"></p>
+        <div class="field-group">
+  <label class="field-label" for="f-rate">Rate you are offered</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-rate" name="rate"
+      data-field="rate" type="number" value="20.98" step="0.01" min="0" aria-describedby="f-rate-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-rate-help">Override with your MCO or state fee-schedule rate if it differs from the state average.</span>
+</div>
+      </fieldset>
+      <fieldset>
+        <legend class="fieldset__legend">The wage</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-wage">Wage you want to pay</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-wage" name="wage"
+      data-field="wage" type="number" value="15.69" step="0.01" min="0" aria-describedby="f-wage-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-wage-help">What you need to offer to hire and keep aides in your market. The BLS median is a starting point, not a ceiling.</span>
+</div>
+        <div class="field-group">
+  <label class="field-label" for="f-target-margin">Target operating margin</label>
+  <div class="range-row">
+    <input type="range" id="f-target-margin" name="target-margin" data-field="target-margin" min="0" max="40" step="1" value="15">
+    <output data-out="target-margin">15%</output>
+  </div>
+  
+</div>
+      </fieldset>
+      <details>
+        <summary class="field-label" style="cursor:pointer">Adjust employment cost assumptions</summary>
+        <div class="tool-form" style="margin-top:12px">
+<fieldset>
+  <legend class="fieldset__legend">Employment cost</legend>
+  <div class="field-group">
+  <label class="field-label" for="f-payroll-taxes">Employer payroll taxes</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-payroll-taxes" name="payroll-taxes"
+      data-field="payroll-taxes" type="number" value="10.5" step="0.01" min="0" aria-describedby="f-payroll-taxes-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-payroll-taxes-help">Employer FICA 7.65% + FUTA 0.6% + state unemployment insurance. The default 10.5% is a planning figure; your state UI rate can move it a lot.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-workers-comp">Workers' compensation</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-workers-comp" name="workers-comp"
+      data-field="workers-comp" type="number" value="8.5" step="0.01" min="0" aria-describedby="f-workers-comp-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-workers-comp-help">Home care is a high-rate class. Check your carrier's rate per $100 of payroll and enter it here.</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-paid-travel">Paid travel / unbillable time</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-paid-travel" name="paid-travel"
+      data-field="paid-travel" type="number" value="6" step="0.01" min="0" aria-describedby="f-paid-travel-help">
+    <span class="input-affix__suffix">%</span>
+  </div>
+  <span class="field-help" id="f-paid-travel-help">Paid hours that cannot be billed, as a share of billed hours (drive time, no-shows, documentation).</span>
+</div>
+  <div class="field-group">
+  <label class="field-label" for="f-mileage">Mileage cost per billed hour</label>
+  <div class="input-affix input-affix--prefix">
+    <input class="input input--money" id="f-mileage" name="mileage"
+      data-field="mileage" type="number" value="0.7" step="0.01" min="0" aria-describedby="f-mileage-help">
+    <span class="input-affix__suffix">$</span><span class="input-affix__suffix">/hr</span>
+  </div>
+  <span class="field-help" id="f-mileage-help">Reimbursement or vehicle cost carried by each billed hour. $0.70 is the 2025 IRS standard business rate — update it if yours differs.</span>
+</div>
+</fieldset></div>
+      </details>
+      <fieldset>
+        <legend class="fieldset__legend">Volume</legend>
+        <div class="field-group">
+  <label class="field-label" for="f-hours">Monthly billed hours</label>
+  <div class="input-affix">
+    <input class="input input--money" id="f-hours" name="hours"
+      data-field="hours" type="number" value="1600" step="0.01" min="0" aria-describedby="f-hours-help">
+    <span class="input-affix__suffix">hrs</span>
+  </div>
+  <span class="field-help" id="f-hours-help">Used to translate the hourly gap into a monthly number.</span>
+</div>
+      </fieldset>
+      <div class="form-actions">
+        <button class="button button--primary" type="submit">Calculate the gap</button>
+      </div>
+    </div>
+  </div>
+</form>
+      <div>
+        <div class="results" data-results="gap" aria-live="polite"><p>Enter a rate and a wage.</p></div>
+        <div class="ad-slot" data-ad-slot="below-tool"><span class="ad-slot__label">Advertisement</span></div>
+      </div>
+    </div>
+  </div>
+</section><section class="section">
+  <div class="wrap prose">
+    <h2>The question behind every staffing crisis</h2>
+    <p>"What wage can this rate actually pay?" is the same question as "why can't we hire?" Home care aides are paid from a fixed per-hour payment. Everything between that payment and the aide's wage — payroll taxes, workers' comp, paid drive time, mileage — comes out first. When the answer is below the local labour market, the agency fills shifts with overtime, agency temps or nobody.</p>
+
+    <div class="formula">wage the rate supports = (rate x (1 - target margin) - mileage per billed hour)
+                         / ((1 + paid travel %) x (1 + payroll taxes % + workers' comp %))
+
+rate the wage requires  = (wage x (1 + paid travel %) x (1 + burden %) + mileage)
+                          / (1 - target margin)</div>
+
+    <h3>Worked example: three states, same arithmetic</h3>
+    <p>Pennsylvania's KFF average personal care agency rate is <strong>$20.98</strong> an hour and the BLS median aide wage in the state is <strong>$14.14</strong> an hour. At 10.5% payroll taxes, 8.5% workers' comp, 6% paid travel, $0.70 mileage and $4.69 of overhead per billed hour, the rate supports a wage of about <strong>$9.87</strong> at a 15% margin — $4.27 short of the median. An agency that pays the median on that rate loses about <strong>$2.24</strong> on every billed hour.</p>
+    <p>Texas is further out: a $17.74 rate supports about <strong>$7.68</strong> against the state median of $11.65. Washington is on the other side of the line: $42.92 supports about <strong>$24.65</strong> against the state median of $22.95, so an agency there can pay above the market wage and still hold a margin. Same formula, same burden assumptions — the state rate is what changes the answer.</p>
+
+    <h3>What to do with a negative gap</h3>
+    <ul>
+      <li><strong>Check the rate you are using.</strong> State averages hide waiver and MCO variation; a specific code or a rural county can pay 20–30% more or less.</li>
+      <li><strong>Separate the payer mix.</strong> If Medicaid hours lose money but private-pay hours cover the overhead, the fix is mix and volume, not wage. The <a href="../payer-mix/">payer mix calculator</a> shows the break-even share.</li>
+      <li><strong>Look at unbillable time.</strong> Cutting drive time 2 points is worth roughly $0.35 an hour at a $16 wage — more than most rate increases.</li>
+      <li><strong>Bring the number to the contract.</strong> "Your rate supports $9.87; the market needs $14.14" is a different conversation from "we need more money".</li>
+    </ul>
+    <aside class="callout callout--note"><p class="callout__title">Averages are a starting point</p><p>The gap is calculated on state averages. Your own fee schedule, MCO contract and workers' comp rate will move it — enter them and the answer changes with yours, not with ours.</p></aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom:10px">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+        <span>HomeCareRateMath</span>
+      </a>
+      <p class="footer-about">Independent rate and margin calculators for U.S. home care agencies, built on KFF, BLS, CareScout and Department of Labor data. No accounts, no stored inputs, no paid rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/payer-pnl/">Payer P&amp;L calculator</a></li><li><a href="../../tools/state-rate-lookup/">State rate lookup</a></li><li><a href="../../tools/rate-wage-gap/">Rate-to-wage gap</a></li><li><a href="../../tools/payer-mix/">Payer mix break-even</a></li><li><a href="../../tools/rate-sheet/">Printable rate sheet</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+        <li><a href="../../codes/">Codes and glossary</a></li>
+        <li><a href="../../resources/">Buying checklist</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HomeCareRateMath. Estimates, not quotes.</span>
+    <span>Rate data 2026 · Updated 2026-11-27 · KFF · BLS · CareScout · DOL</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

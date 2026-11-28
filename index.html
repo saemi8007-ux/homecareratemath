@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeCareRateMath — Medicaid home care rates, margins and break-even</title>
+<meta name="description" content="Home care agency calculators: Medicaid payer margin, state personal care rates for 2026, rate-to-wage gap, payer mix break-even and a printable rate sheet.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/homecareratemath/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#f7f4ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HomeCareRateMath">
+<meta property="og:title" content="HomeCareRateMath — Medicaid home care rates, margins and break-even">
+<meta property="og:description" content="Home care agency calculators: Medicaid payer margin, state personal care rates for 2026, rate-to-wage gap, payer mix break-even and a printable rate sheet.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/homecareratemath/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HomeCareRateMath — Medicaid home care rates, margins and break-even">
+<meta name="twitter:description" content="Home care agency calculators: Medicaid payer margin, state personal care rates for 2026, rate-to-wage gap, payer mix break-even and a printable rate sheet.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230d3b3d%22/%3E%3Cpath%20d%3D%22M8%2020.5h3.2v-6.2H8zM14.4%2020.5h3.2V8h-3.2zM20.8%2020.5H24v-4.1h-3.2z%22%20fill%3D%22%23f1e6cf%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/css/styles.css">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HomeCareRateMath", "url": "https://saemi8007-ux.github.io/homecareratemath/"}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="./">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+      <span>HomeCareRateMath<small>home care rate math</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="./tools/">Calculators</a><a href="./states/">State rates</a><a href="./guides/">Guides</a><a href="./codes/">Codes</a><a href="./methodology/">Method</a><a href="./about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <span class="eyebrow">Home care economics · 2026</span>
+      <h1>What your state pays. What the hour costs. The margin in between.</h1>
+      <p class="hero__lede">A Medicaid personal care rate is not a business model. Put your state's rate, your caregiver wage and your overhead in one place and see whether the contract makes money — and what it would take to make it.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="./tools/payer-pnl/">Calculate a payer margin</a>
+        <a class="button button--ghost" href="./states/">See my state's rates</a>
+      </div>
+      <p class="hero__note">No account, no sign-in, nothing stored on a server. 48 jurisdictions with 2026 rates.</p>
+    </div>
+    <div class="hero__panel">
+      <h2>Where the national numbers land</h2>
+      <p>Medians from the sources this site uses, and what they imply for one billed hour.</p>
+      <div class="mini-rows">
+        <div class="mini-row"><span>Medicaid rate to a personal care agency</span><span>$27.45</span></div>
+        <div class="mini-row"><span>Private-pay median, non-medical care</span><span>$35</span></div>
+        <div class="mini-row"><span>Aide median wage (BLS, May 2025)</span><span>$17.21</span></div>
+        <div class="mini-row"><span>Loaded cost at that wage, 1,600 hrs + $7,500 overhead</span><span>$27.10</span></div>
+        <div class="mini-row mini-row--good"><span>Margin on the median Medicaid rate</span><span>$0.35</span></div>
+      </div>
+      <p class="hero__note" style="margin-top:14px">Payroll taxes 10.5%, workers' comp 8.5%, paid travel 6%, mileage $0.70/hr. Change every assumption in the calculator.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Five calculators, one question</h2>
+      <p>Every tool here answers a version of "does this payer leave anything?" They share the same data and the same cost model, so a number from one page matches the next.</p>
+    </div>
+    <div class="grid grid--tools"><a class="card card--link" href="./tools/payer-pnl/"><h3>Payer P&amp;L calculator</h3><p>Rate, wage, burden, mileage and overhead into margin per billed hour, break-even rate and the rate your target margin needs.</p><span class='pill'>Most used</span><span class="card__link">Open →</span></a><a class="card card--link" href="./tools/state-rate-lookup/"><h3>State rate lookup</h3><p>All 51 jurisdictions: 2026 KFF agency rate, private-pay median, BLS median wage and the wage each rate can support.</p><span class='pill'>2026 data</span><span class="card__link">Open →</span></a><a class="card card--link" href="./tools/rate-wage-gap/"><h3>Rate-to-wage gap</h3><p>What wage can this rate pay? Or what rate does this wage need? Compare the answer with the market wage in your state.</p><span class="card__link">Open →</span></a><a class="card card--link" href="./tools/payer-mix/"><h3>Payer mix break-even</h3><p>Model private pay against Medicaid: blended margin and the private share that covers overhead.</p><span class="card__link">Open →</span></a><a class="card card--link" href="./tools/rate-sheet/"><h3>Printable rate sheet</h3><p>A one-page rate and margin sheet for a bank, a buyer or a contract meeting. Prints or saves as PDF.</p><span class="card__link">Open →</span></a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>The three numbers that decide a contract</h2>
+    </div>
+    <div class="grid grid--3">
+      <div class="card"><h3>1. The rate</h3><p>What the payer pays per billed hour. State averages are a starting hypothesis; the state's fee schedule and your MCO contract are the number.</p><p class="card__meta">2026 median: $27.45 · range $17.74–$50.84</p></div>
+      <div class="card"><h3>2. The loaded cost</h3><p>Wage, plus payroll taxes, workers' comp, paid travel and mileage, plus overhead spread across billed hours. Most owners know the wage and guess the rest.</p><p class="card__meta">A $17.21 wage costs about $22.41 per billed hour before overhead</p></div>
+      <div class="card"><h3>3. The volume</h3><p>Billed hours determine whether a thin margin pays for fixed overhead. Break-even hours is the number that turns a rate into a business.</p><p class="card__meta">$7,500 overhead across 1,600 hours = $4.69 per billed hour</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items:start">
+      <div class="prose" style="max-width:none">
+        <h2>Built on public data, dated and cited</h2>
+        <p>Rates come from KFF's 2026 survey of state Medicaid home care programmes, published 20 November 2026. Wages come from the Bureau of Labor Statistics' May 2025 estimates for home health and personal care aides. Private-pay medians come from the CareScout 2025 Cost of Care Survey. Minimum wages come from the U.S. Department of Labor.</p>
+        <p>Each state page links the state's own Medicaid programme, and the state's Access Rule rate disclosure where one was found. Nothing on this site is scraped from a competitor or estimated without saying so.</p>
+        <a class="button button--ghost" href="./methodology/">Read the method and the limits</a>
+      </div>
+      <div class="card">
+        <h3>What this site will not do</h3>
+        <ul>
+          <li>Ask you to create an account to see a number.</li>
+          <li>Store your wage or overhead on a server.</li>
+          <li>Call a state average a contract rate.</li>
+          <li>Take money from a vendor to rank it first.</li>
+        </ul>
+        <p class="card__meta">Read the <a href="./privacy/">privacy policy</a> for how the calculators and any advertising cookies work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Guides for the person who signs the contract</h2>
+      <p>How rates are set, how to read a state's disclosure, what a wage increase really costs, and why payer mix decides what an agency is worth.</p>
+    </div>
+    <div class="grid grid--2">
+      <a class="card card--link" href="./guides/how-medicaid-home-care-rates-are-set/"><h3>How Medicaid home care rates are actually set</h3><p>State plan, waivers, managed care and the Access Rule — four doors, four different prices.</p><span class="card__link">Read →</span></a>
+      <a class="card card--link" href="./guides/reading-rate-disclosures/"><h3>How to read a state's rate disclosure</h3><p>Since July 2026 the rates are public. Here is how to find yours without mistaking a 15-minute unit for an hourly rate.</p><span class="card__link">Read →</span></a>
+    </div>
+    <p style="margin-top:22px"><a href="./guides/">All five guides →</a></p>
+  </div>
+</section>
+
+<section class="wrap">
+  <section class="cta-band"><div><h2>Start with your own state</h2><p>The state page gives you the rate, the wage room and the margin at three wage levels. The calculator takes it from there.</p></div><a class="button button--primary" href="./states/">Open state rates</a></section>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="./" style="margin-bottom:10px">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 22h3.4v-7H7zM14.3 22h3.4V7h-3.4zM21.6 22H25v-4.6h-3.4z" fill="currentColor"/></svg></span>
+        <span>HomeCareRateMath</span>
+      </a>
+      <p class="footer-about">Independent rate and margin calculators for U.S. home care agencies, built on KFF, BLS, CareScout and Department of Labor data. No accounts, no stored inputs, no paid rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="./tools/payer-pnl/">Payer P&amp;L calculator</a></li><li><a href="./tools/state-rate-lookup/">State rate lookup</a></li><li><a href="./tools/rate-wage-gap/">Rate-to-wage gap</a></li><li><a href="./tools/payer-mix/">Payer mix break-even</a></li><li><a href="./tools/rate-sheet/">Printable rate sheet</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="./states/">Rates by state</a></li>
+        <li><a href="./methodology/">Method and sources</a></li>
+        <li><a href="./guides/">Guides</a></li>
+        <li><a href="./codes/">Codes and glossary</a></li>
+        <li><a href="./resources/">Buying checklist</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="./about/">About</a></li>
+        <li><a href="./contact/">Contact</a></li>
+        <li><a href="./privacy/">Privacy policy</a></li>
+        <li><a href="./terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HomeCareRateMath. Estimates, not quotes.</span>
+    <span>Rate data 2026 · Updated 2026-11-27 · KFF · BLS · CareScout · DOL</span>
+  </div>
+</footer>
+<script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
